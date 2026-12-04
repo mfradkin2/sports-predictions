@@ -183,42 +183,6 @@
  "optimizer": [
   {
    "adopted": false,
-   "at": "2026-12-02T19:30:50Z",
-   "end": 0.6787,
-   "evals": 37,
-   "moves": [
-    {
-     "from": 0.6791,
-     "move": "with h2h_diff",
-     "to": 0.6789
-    },
-    {
-     "from": 0.6789,
-     "move": "without rest_diff",
-     "to": 0.6787
-    }
-   ],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "margin_diff",
-     "venue_diff",
-     "rest_diff",
-     "h2h_diff",
-     "exp_diff"
-    ],
-    "form": {
-     "decay": 0.85,
-     "n": 25
-    },
-    "logloss": 0.68,
-    "won": false
-   },
-   "start": 0.6791
-  },
-  {
-   "adopted": false,
    "at": "2026-12-02T20:31:03Z",
    "end": 0.6787,
    "evals": 37,
@@ -1942,6 +1906,40 @@
     "won": false
    },
    "start": 0.6793
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-04T11:13:01Z",
+   "end": 0.6789,
+   "evals": 37,
+   "moves": [
+    {
+     "from": 0.6793,
+     "move": "with h2h_diff",
+     "to": 0.679
+    },
+    {
+     "from": 0.679,
+     "move": "without rest_diff",
+     "to": 0.6789
+    }
+   ],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "wpct_diff",
+     "off_diff",
+     "def_diff"
+    ],
+    "form": {
+     "decay": 0.8,
+     "n": 30
+    },
+    "logloss": 0.6808,
+    "won": false
+   },
+   "start": 0.6793
   }
  ],
  "props": {
@@ -2445,31 +2443,6 @@
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-02T09:30:15Z",
-   "metrics": {
-    "acc": 0.5547,
-    "brier": 0.2429,
-    "elo_only": {
-     "acc": 0.5576,
-     "brier": 0.2438,
-     "logloss": 0.6806,
-     "n": 1727
-    },
-    "glm_only": {
-     "acc": 0.5431,
-     "brier": 0.2479,
-     "logloss": 0.6893,
-     "n": 1727
-    },
-    "logloss": 0.6787,
-    "n": 1727
-   },
-   "model_version": 3,
-   "notes": "1817 completed games; changed: with h2h_diff, without rest_diff",
-   "reason": "kept incumbent (challenger 0.6787 vs 0.6769)"
-  },
   {
    "adopted": false,
    "at": "2026-12-02T10:31:08Z",
@@ -3944,7 +3917,32 @@
    "model_version": 3,
    "notes": "1814 completed games; changed: with h2h_diff, without rest_diff",
    "reason": "kept incumbent (challenger 0.6789 vs 0.6769)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-04T11:13:01Z",
+   "metrics": {
+    "acc": 0.5539,
+    "brier": 0.243,
+    "elo_only": {
+     "acc": 0.5603,
+     "brier": 0.2441,
+     "logloss": 0.6811,
+     "n": 1724
+    },
+    "glm_only": {
+     "acc": 0.5394,
+     "brier": 0.2478,
+     "logloss": 0.6891,
+     "n": 1724
+    },
+    "logloss": 0.6789,
+    "n": 1724
+   },
+   "model_version": 3,
+   "notes": "1814 completed games; changed: with h2h_diff, without rest_diff",
+   "reason": "kept incumbent (challenger 0.6789 vs 0.6769)"
   }
  ],
- "updated": "2026-12-04T10:30:06Z"
+ "updated": "2026-12-04T11:13:08Z"
 }
