@@ -1,5 +1,5 @@
 {
- "archive_size": 1850,
+ "archive_size": 1853,
  "best": {
   "adopted_at": "2026-11-13T03:30:25Z",
   "metrics": {
@@ -58,12 +58,12 @@
    "Chicago Blackhawks": 46,
    "Colorado Avalanche": 49,
    "Columbus Blue Jackets": 44,
-   "Dallas Stars": 47,
+   "Dallas Stars": 48,
    "Detroit Red Wings": 46,
    "Edmonton Oilers": 50,
    "Florida Panthers": 46,
-   "Los Angeles Kings": 44,
-   "Minnesota Wild": 51,
+   "Los Angeles Kings": 45,
+   "Minnesota Wild": 52,
    "Montreal Canadiens": 52,
    "Nashville Predators": 46,
    "New Jersey Devils": 47,
@@ -73,13 +73,13 @@
    "Philadelphia Flyers": 51,
    "Pittsburgh Penguins": 48,
    "San Jose Sharks": 49,
-   "Seattle Kraken": 42,
+   "Seattle Kraken": 43,
    "St. Louis Blues": 46,
    "Tampa Bay Lightning": 47,
    "Toronto Maple Leafs": 47,
-   "Utah Mammoth": 49,
+   "Utah Mammoth": 50,
    "Vancouver Canucks": 46,
-   "Vegas Golden Knights": 52,
+   "Vegas Golden Knights": 53,
    "Washington Capitals": 44,
    "Winnipeg Jets": 48
   },
@@ -99,12 +99,12 @@
    "Chicago Blackhawks": 1435.38,
    "Colorado Avalanche": 1589.82,
    "Columbus Blue Jackets": 1479.1,
-   "Dallas Stars": 1557.8,
+   "Dallas Stars": 1551.7,
    "Detroit Red Wings": 1456.29,
    "Edmonton Oilers": 1535.88,
    "Florida Panthers": 1520.71,
-   "Los Angeles Kings": 1470.53,
-   "Minnesota Wild": 1567.82,
+   "Los Angeles Kings": 1465.63,
+   "Minnesota Wild": 1572.72,
    "Montreal Canadiens": 1522.99,
    "Nashville Predators": 1520.69,
    "New Jersey Devils": 1565.13,
@@ -114,112 +114,73 @@
    "Philadelphia Flyers": 1476.28,
    "Pittsburgh Penguins": 1457.85,
    "San Jose Sharks": 1422.65,
-   "Seattle Kraken": 1444.55,
+   "Seattle Kraken": 1450.65,
    "St. Louis Blues": 1508.47,
    "Tampa Bay Lightning": 1561.04,
    "Toronto Maple Leafs": 1430.91,
-   "Utah Mammoth": 1499.37,
+   "Utah Mammoth": 1491.59,
    "Vancouver Canucks": 1338.98,
-   "Vegas Golden Knights": 1531.27,
+   "Vegas Golden Knights": 1539.05,
    "Washington Capitals": 1506.46,
    "Winnipeg Jets": 1481.36
   }
  },
  "last_metrics": {
-  "acc": 0.5596,
-  "brier": 0.2431,
+  "acc": 0.5615,
+  "brier": 0.2432,
   "elo_only": {
-   "acc": 0.5601,
+   "acc": 0.5603,
    "brier": 0.2441,
    "logloss": 0.6811,
-   "n": 1721
+   "n": 1724
   },
   "glm_only": {
-   "acc": 0.5392,
+   "acc": 0.5377,
    "brier": 0.2497,
-   "logloss": 0.6928,
-   "n": 1721
+   "logloss": 0.6929,
+   "n": 1724
   },
-  "logloss": 0.6792,
-  "n": 1721
+  "logloss": 0.6793,
+  "n": 1724
  },
  "league": "nhl",
  "ledger": {
   "components": {
    "elo": {
-    "acc": 0.568,
+    "acc": 0.5686,
     "brier": 0.2419,
     "logloss": 0.6769,
-    "n": 456
+    "n": 459
    },
    "final": {
-    "acc": 0.5461,
-    "brier": 0.2485,
-    "logloss": 0.6914,
-    "n": 456
+    "acc": 0.5468,
+    "brier": 0.2484,
+    "logloss": 0.6912,
+    "n": 459
    },
    "glm": {
-    "acc": 0.5442,
-    "brier": 0.2468,
-    "logloss": 0.6866,
-    "n": 351
+    "acc": 0.548,
+    "brier": 0.2465,
+    "logloss": 0.6861,
+    "n": 354
    },
    "prior": {
-    "acc": 0.5439,
-    "brier": 0.2601,
-    "logloss": 0.7233,
-    "n": 456
+    "acc": 0.5447,
+    "brier": 0.2598,
+    "logloss": 0.7227,
+    "n": 459
    }
   },
-  "graded": 456,
+  "graded": 459,
   "trust": {
-   "logloss": 0.6854,
-   "n": 456,
+   "logloss": 0.6849,
+   "n": 459,
    "trust": 0.85
   }
  },
  "model_version": 3,
- "new_games_this_run": 0,
+ "new_games_this_run": 3,
  "optimizer": [
-  {
-   "adopted": false,
-   "at": "2026-12-02T14:30:47Z",
-   "end": 0.6787,
-   "evals": 37,
-   "moves": [
-    {
-     "from": 0.6791,
-     "move": "with h2h_diff",
-     "to": 0.6789
-    },
-    {
-     "from": 0.6789,
-     "move": "without rest_diff",
-     "to": 0.6787
-    }
-   ],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "form_diff",
-     "margin_diff",
-     "venue_diff",
-     "b2b_diff",
-     "h2h_diff",
-     "wpct_diff",
-     "off_diff",
-     "def_diff"
-    ],
-    "form": {
-     "decay": 1.0,
-     "n": 8
-    },
-    "logloss": 0.6796,
-    "won": false
-   },
-   "start": 0.6791
-  },
   {
    "adopted": false,
    "at": "2026-12-02T15:30:29Z",
@@ -1942,39 +1903,75 @@
     "won": false
    },
    "start": 0.6792
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-04T06:30:04Z",
+   "end": 0.6789,
+   "evals": 37,
+   "moves": [
+    {
+     "from": 0.6793,
+     "move": "with h2h_diff",
+     "to": 0.679
+    },
+    {
+     "from": 0.679,
+     "move": "without rest_diff",
+     "to": 0.6789
+    }
+   ],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "margin_diff",
+     "rest_diff",
+     "h2h_diff",
+     "off_diff",
+     "sos_diff"
+    ],
+    "form": {
+     "decay": 0.85,
+     "n": 12
+    },
+    "logloss": 0.6808,
+    "won": false
+   },
+   "start": 0.6793
   }
  ],
  "props": {
-  "graded_this_run": 15,
+  "graded_this_run": 197,
   "lines": {
    "games": 4,
    "mode": "book",
-   "status": "live"
+   "status": "cached"
   },
   "record": {
    "by_conf": {
     "high": {
-     "hit": 4502,
-     "n": 6224,
-     "pct": 0.7233
+     "hit": 4529,
+     "n": 6267,
+     "pct": 0.7227
     },
     "low": {
-     "hit": 5085,
-     "n": 10563,
-     "pct": 0.4814
+     "hit": 5115,
+     "n": 10638,
+     "pct": 0.4808
     },
     "med": {
-     "hit": 4107,
-     "n": 6823,
+     "hit": 4144,
+     "n": 6885,
      "pct": 0.6019
     }
    },
    "by_key": {
     "assists": {
-     "hit": 4999,
+     "hit": 5032,
      "label": "Assists",
-     "n": 7678,
-     "pct": 0.6511
+     "n": 7737,
+     "pct": 0.6504
     },
     "blocks": {
      "hit": 0,
@@ -1983,16 +1980,16 @@
      "pct": 0.0
     },
     "goal": {
-     "hit": 338,
+     "hit": 339,
      "label": "Anytime Goal",
-     "n": 653,
-     "pct": 0.5176
+     "n": 658,
+     "pct": 0.5152
     },
     "points": {
-     "hit": 4374,
+     "hit": 4405,
      "label": "Points",
-     "n": 7878,
-     "pct": 0.5552
+     "n": 7938,
+     "pct": 0.5549
     },
     "saves": {
      "hit": 183,
@@ -2001,17 +1998,17 @@
      "pct": 0.5495
     },
     "sog": {
-     "hit": 3800,
+     "hit": 3829,
      "label": "Shots on Goal",
-     "n": 7064,
-     "pct": 0.5379
+     "n": 7120,
+     "pct": 0.5378
     }
    },
    "by_source": {
     "book": {
-     "hit": 13694,
-     "n": 23610,
-     "pct": 0.58
+     "hit": 13788,
+     "n": 23790,
+     "pct": 0.5796
     }
    },
    "curve": [
@@ -2394,41 +2391,41 @@
      "n": 113
     },
     {
-     "correct": 331,
-     "cum_acc": 0.58,
+     "correct": 425,
+     "cum_acc": 0.5796,
      "date": "2026-12-03",
-     "n": 530
+     "n": 710
     }
    ],
-   "hit": 13694,
-   "pct": 0.58,
-   "total": 23610
+   "hit": 13788,
+   "pct": 0.5796,
+   "total": 23790
   },
   "tuning": {
    "_market": {
     "default": 10,
     "k": 80,
-    "logloss": 0.6517,
-    "logloss_default": 0.6538,
-    "n": 23610
+    "logloss": 0.6519,
+    "logloss_default": 0.6541,
+    "n": 23790
    },
    "assists": {
-    "bias": 1.0021,
-    "n": 7608,
-    "raw_bias": 1.0021,
-    "spread": 1.0079
+    "bias": 1.0018,
+    "n": 7667,
+    "raw_bias": 1.0018,
+    "spread": 1.0073
    },
    "goal": {
-    "bias": 0.9262,
-    "n": 653,
-    "raw_bias": 0.9262,
-    "spread": 1.0225
+    "bias": 0.9294,
+    "n": 658,
+    "raw_bias": 0.9294,
+    "spread": 1.0201
    },
    "points": {
-    "bias": 1.0007,
-    "n": 7829,
-    "raw_bias": 1.0007,
-    "spread": 1.0114
+    "bias": 1.0009,
+    "n": 7889,
+    "raw_bias": 1.0009,
+    "spread": 1.01
    },
    "saves": {
     "bias": 1.005,
@@ -2437,39 +2434,14 @@
     "spread": 1.4666
    },
    "sog": {
-    "bias": 0.9938,
-    "n": 7060,
-    "raw_bias": 0.9938,
-    "spread": 1.0521
+    "bias": 0.9927,
+    "n": 7116,
+    "raw_bias": 0.9927,
+    "spread": 1.0527
    }
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-02T02:30:21Z",
-   "metrics": {
-    "acc": 0.5559,
-    "brier": 0.2432,
-    "elo_only": {
-     "acc": 0.557,
-     "brier": 0.2441,
-     "logloss": 0.6811,
-     "n": 1718
-    },
-    "glm_only": {
-     "acc": 0.5466,
-     "brier": 0.2497,
-     "logloss": 0.6931,
-     "n": 1718
-    },
-    "logloss": 0.6792,
-    "n": 1718
-   },
-   "model_version": 3,
-   "notes": "1808 completed games; changed: with h2h_diff",
-   "reason": "kept incumbent (challenger 0.6792 vs 0.6769)"
-  },
   {
    "adopted": false,
    "at": "2026-12-02T03:29:54Z",
@@ -3944,7 +3916,32 @@
    "model_version": 3,
    "notes": "1811 completed games",
    "reason": "kept incumbent (challenger 0.6792 vs 0.6769)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-04T06:30:04Z",
+   "metrics": {
+    "acc": 0.5539,
+    "brier": 0.243,
+    "elo_only": {
+     "acc": 0.5603,
+     "brier": 0.2441,
+     "logloss": 0.6811,
+     "n": 1724
+    },
+    "glm_only": {
+     "acc": 0.5394,
+     "brier": 0.2478,
+     "logloss": 0.6891,
+     "n": 1724
+    },
+    "logloss": 0.6789,
+    "n": 1724
+   },
+   "model_version": 3,
+   "notes": "1814 completed games; changed: with h2h_diff, without rest_diff",
+   "reason": "kept incumbent (challenger 0.6789 vs 0.6769)"
   }
  ],
- "updated": "2026-12-04T05:30:11Z"
+ "updated": "2026-12-04T06:30:10Z"
 }
