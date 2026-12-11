@@ -184,37 +184,6 @@
  "optimizer": [
   {
    "adopted": false,
-   "at": "2026-12-09T14:30:15Z",
-   "end": 0.6771,
-   "evals": 27,
-   "moves": [
-    {
-     "from": 0.6773,
-     "move": "without rest_diff",
-     "to": 0.6771
-    }
-   ],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "venue_diff",
-     "off_diff",
-     "def_diff",
-     "sos_diff",
-     "exp_diff"
-    ],
-    "form": {
-     "decay": 0.8,
-     "n": 20
-    },
-    "logloss": 0.6792,
-    "won": false
-   },
-   "start": 0.6773
-  },
-  {
-   "adopted": false,
    "at": "2026-12-09T15:05:19Z",
    "end": 0.6771,
    "evals": 27,
@@ -1540,6 +1509,32 @@
     "won": false
    },
    "start": 0.6769
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-11T04:30:08Z",
+   "end": 0.6769,
+   "evals": 18,
+   "moves": [],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "form_diff",
+     "venue_diff",
+     "rest_diff",
+     "h2h_diff",
+     "off_diff",
+     "def_diff"
+    ],
+    "form": {
+     "decay": 0.97,
+     "n": 20
+    },
+    "logloss": 0.6784,
+    "won": false
+   },
+   "start": 0.6769
   }
  ],
  "props": {
@@ -1547,7 +1542,7 @@
   "lines": {
    "games": 4,
    "mode": "book",
-   "status": "cached"
+   "status": "live"
   },
   "record": {
    "by_conf": {
@@ -2085,31 +2080,6 @@
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-09T05:30:27Z",
-   "metrics": {
-    "acc": 0.5605,
-    "brier": 0.2422,
-    "elo_only": {
-     "acc": 0.5617,
-     "brier": 0.2432,
-     "logloss": 0.6793,
-     "n": 1759
-    },
-    "glm_only": {
-     "acc": 0.5514,
-     "brier": 0.249,
-     "logloss": 0.6917,
-     "n": 1759
-    },
-    "logloss": 0.6771,
-    "n": 1759
-   },
-   "model_version": 3,
-   "notes": "1849 completed games; changed: with form_diff",
-   "reason": "kept incumbent (challenger 0.6771 vs 0.6768)"
-  },
   {
    "adopted": false,
    "at": "2026-12-09T06:12:17Z",
@@ -3584,7 +3554,32 @@
    "model_version": 3,
    "notes": "1861 completed games",
    "reason": "kept incumbent (challenger 0.6769 vs 0.6768)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-11T04:30:08Z",
+   "metrics": {
+    "acc": 0.5601,
+    "brier": 0.242,
+    "elo_only": {
+     "acc": 0.5618,
+     "brier": 0.2431,
+     "logloss": 0.679,
+     "n": 1771
+    },
+    "glm_only": {
+     "acc": 0.5432,
+     "brier": 0.2487,
+     "logloss": 0.6911,
+     "n": 1771
+    },
+    "logloss": 0.6769,
+    "n": 1771
+   },
+   "model_version": 3,
+   "notes": "1861 completed games",
+   "reason": "kept incumbent (challenger 0.6769 vs 0.6768)"
   }
  ],
- "updated": "2026-12-11T03:55:39Z"
+ "updated": "2026-12-11T04:30:15Z"
 }
