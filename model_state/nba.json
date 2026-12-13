@@ -175,44 +175,8 @@
   }
  },
  "model_version": 3,
- "new_games_this_run": 1,
+ "new_games_this_run": 0,
  "optimizer": [
-  {
-   "adopted": false,
-   "at": "2026-12-11T10:29:48Z",
-   "end": 0.6033,
-   "evals": 35,
-   "moves": [
-    {
-     "from": 0.6036,
-     "move": "with venue_diff",
-     "to": 0.6034
-    },
-    {
-     "from": 0.6034,
-     "move": "with rest_diff",
-     "to": 0.6033
-    }
-   ],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "margin_diff",
-     "rest_diff",
-     "h2h_diff",
-     "def_diff",
-     "sos_diff"
-    ],
-    "form": {
-     "decay": 0.85,
-     "n": 25
-    },
-    "logloss": 0.6065,
-    "won": false
-   },
-   "start": 0.6036
-  },
   {
    "adopted": false,
    "at": "2026-12-11T11:29:17Z",
@@ -1702,12 +1666,45 @@
     "won": false
    },
    "start": 0.6035
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-13T01:29:08Z",
+   "end": 0.6033,
+   "evals": 20,
+   "moves": [
+    {
+     "from": 0.6035,
+     "move": "form window",
+     "to": 0.6033
+    }
+   ],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "venue_diff",
+     "rest_diff",
+     "b2b_diff",
+     "h2h_diff",
+     "wpct_diff",
+     "sos_diff",
+     "exp_diff"
+    ],
+    "form": {
+     "decay": 0.8,
+     "n": 8
+    },
+    "logloss": 0.6063,
+    "won": false
+   },
+   "start": 0.6035
   }
  ],
  "props": {
-  "graded_this_run": 96,
+  "graded_this_run": 12,
   "lines": {
-   "games": 1,
+   "games": 2,
    "mode": "book",
    "status": "live"
   },
@@ -2145,31 +2142,6 @@
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-11T01:29:31Z",
-   "metrics": {
-    "acc": 0.6792,
-    "brier": 0.2071,
-    "elo_only": {
-     "acc": 0.6722,
-     "brier": 0.2086,
-     "logloss": 0.6043,
-     "n": 1574
-    },
-    "glm_only": {
-     "acc": 0.6753,
-     "brier": 0.2128,
-     "logloss": 0.6165,
-     "n": 1574
-    },
-    "logloss": 0.6013,
-    "n": 1574
-   },
-   "model_version": 3,
-   "notes": "1664 completed games",
-   "reason": "kept incumbent (challenger 0.6013 vs 0.5911)"
-  },
   {
    "adopted": false,
    "at": "2026-12-11T02:29:34Z",
@@ -3644,7 +3616,32 @@
    "model_version": 3,
    "notes": "1679 completed games; changed: form window",
    "reason": "kept incumbent (challenger 0.6033 vs 0.5911)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-13T01:29:07Z",
+   "metrics": {
+    "acc": 0.6778,
+    "brier": 0.2079,
+    "elo_only": {
+     "acc": 0.6702,
+     "brier": 0.2095,
+     "logloss": 0.6065,
+     "n": 1589
+    },
+    "glm_only": {
+     "acc": 0.6753,
+     "brier": 0.2133,
+     "logloss": 0.6175,
+     "n": 1589
+    },
+    "logloss": 0.6033,
+    "n": 1589
+   },
+   "model_version": 3,
+   "notes": "1679 completed games; changed: form window",
+   "reason": "kept incumbent (challenger 0.6033 vs 0.5911)"
   }
  ],
- "updated": "2026-12-13T00:29:29Z"
+ "updated": "2026-12-13T01:29:12Z"
 }
