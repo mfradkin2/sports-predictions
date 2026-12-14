@@ -1,5 +1,5 @@
 {
- "archive_size": 489,
+ "archive_size": 491,
  "best": {
   "adopted_at": "2026-11-30T01:28:55Z",
   "metrics": {
@@ -69,9 +69,9 @@
    "Indianapolis Colts": 17,
    "Jacksonville Jaguars": 16,
    "Kansas City Chiefs": 17,
-   "Las Vegas Raiders": 16,
-   "Los Angeles Chargers": 16,
-   "Los Angeles Rams": 17,
+   "Las Vegas Raiders": 17,
+   "Los Angeles Chargers": 17,
+   "Los Angeles Rams": 18,
    "Miami Dolphins": 17,
    "Minnesota Vikings": 17,
    "NFC": 0,
@@ -81,7 +81,7 @@
    "New York Jets": 17,
    "Philadelphia Eagles": 17,
    "Pittsburgh Steelers": 16,
-   "San Francisco 49ers": 16,
+   "San Francisco 49ers": 17,
    "Seattle Seahawks": 17,
    "Tampa Bay Buccaneers": 17,
    "Tennessee Titans": 17,
@@ -112,9 +112,9 @@
    "Indianapolis Colts": 1389.6,
    "Jacksonville Jaguars": 1621.18,
    "Kansas City Chiefs": 1591.57,
-   "Las Vegas Raiders": 1414.02,
-   "Los Angeles Chargers": 1290.24,
-   "Los Angeles Rams": 1608.44,
+   "Las Vegas Raiders": 1346.47,
+   "Los Angeles Chargers": 1357.79,
+   "Los Angeles Rams": 1588.28,
    "Miami Dolphins": 1265.01,
    "Minnesota Vikings": 1642.31,
    "NFC": 1527.87,
@@ -124,7 +124,7 @@
    "New York Jets": 1360.93,
    "Philadelphia Eagles": 1303.39,
    "Pittsburgh Steelers": 1605.33,
-   "San Francisco 49ers": 1744.45,
+   "San Francisco 49ers": 1764.61,
    "Seattle Seahawks": 1666.69,
    "Tampa Bay Buccaneers": 1455.67,
    "Tennessee Titans": 1306.4,
@@ -132,93 +132,61 @@
   }
  },
  "last_metrics": {
-  "acc": 0.665,
-  "brier": 0.2131,
+  "acc": 0.6566,
+  "brier": 0.2135,
   "elo_only": {
-   "acc": 0.6574,
-   "brier": 0.2138,
-   "logloss": 0.613,
-   "n": 397
+   "acc": 0.6566,
+   "brier": 0.2142,
+   "logloss": 0.6138,
+   "n": 399
   },
   "glm_only": {
-   "acc": 0.6272,
-   "brier": 0.2315,
-   "logloss": 0.6562,
-   "n": 397
+   "acc": 0.6266,
+   "brier": 0.232,
+   "logloss": 0.6572,
+   "n": 399
   },
-  "logloss": 0.6118,
-  "n": 397
+  "logloss": 0.6129,
+  "n": 399
  },
  "league": "nfl",
  "ledger": {
   "components": {
    "elo": {
-    "acc": 0.6238,
-    "brier": 0.2151,
-    "logloss": 0.6149,
-    "n": 202
+    "acc": 0.6225,
+    "brier": 0.2158,
+    "logloss": 0.6165,
+    "n": 204
    },
    "final": {
-    "acc": 0.6485,
-    "brier": 0.2285,
-    "logloss": 0.6498,
-    "n": 202
+    "acc": 0.6471,
+    "brier": 0.2296,
+    "logloss": 0.6525,
+    "n": 204
    },
    "glm": {
-    "acc": 0.599,
-    "brier": 0.2504,
-    "logloss": 0.7189,
-    "n": 202
+    "acc": 0.598,
+    "brier": 0.2512,
+    "logloss": 0.7203,
+    "n": 204
    },
    "prior": {
-    "acc": 0.6364,
-    "brier": 0.2293,
-    "logloss": 0.657,
-    "n": 187
+    "acc": 0.6349,
+    "brier": 0.2305,
+    "logloss": 0.66,
+    "n": 189
    }
   },
-  "graded": 202,
+  "graded": 204,
   "trust": {
-   "logloss": 0.6568,
-   "n": 187,
+   "logloss": 0.6597,
+   "n": 189,
    "trust": 0.05
   }
  },
  "model_version": 3,
- "new_games_this_run": 0,
+ "new_games_this_run": 2,
  "optimizer": [
-  {
-   "adopted": false,
-   "at": "2026-12-12T10:28:57Z",
-   "end": 0.6143,
-   "evals": 20,
-   "moves": [
-    {
-     "from": 0.6146,
-     "move": "form decay",
-     "to": 0.6143
-    }
-   ],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "form_diff",
-     "margin_diff",
-     "rest_diff",
-     "off_diff",
-     "def_diff",
-     "exp_diff"
-    ],
-    "form": {
-     "decay": 0.8,
-     "n": 25
-    },
-    "logloss": 0.615,
-    "won": false
-   },
-   "start": 0.6146
-  },
   {
    "adopted": false,
    "at": "2026-12-12T11:28:33Z",
@@ -1731,14 +1699,47 @@
     "won": false
    },
    "start": 0.6119
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-14T00:28:53Z",
+   "end": 0.6126,
+   "evals": 20,
+   "moves": [
+    {
+     "from": 0.6129,
+     "move": "form decay",
+     "to": 0.6126
+    }
+   ],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "form_diff",
+     "margin_diff",
+     "venue_diff",
+     "rest_diff",
+     "h2h_diff",
+     "off_diff",
+     "def_diff"
+    ],
+    "form": {
+     "decay": 0.9,
+     "n": 8
+    },
+    "logloss": 0.6129,
+    "won": false
+   },
+   "start": 0.6129
   }
  ],
  "props": {
-  "graded_this_run": 18,
+  "graded_this_run": 114,
   "lines": {
-   "games": 2,
+   "games": 1,
    "mode": "book",
-   "status": "budgeted"
+   "status": "live"
   },
   "record": {
    "by_conf": {
@@ -1748,95 +1749,95 @@
      "pct": 0.5862
     },
     "low": {
-     "hit": 3430,
-     "n": 6805,
-     "pct": 0.504
+     "hit": 3475,
+     "n": 6892,
+     "pct": 0.5042
     },
     "med": {
-     "hit": 731,
-     "n": 1272,
-     "pct": 0.5747
+     "hit": 739,
+     "n": 1283,
+     "pct": 0.576
     }
    },
    "by_key": {
     "anytd": {
-     "hit": 315,
+     "hit": 318,
      "label": "Anytime TD",
-     "n": 585,
-     "pct": 0.5385
+     "n": 594,
+     "pct": 0.5354
     },
     "pass_att": {
-     "hit": 157,
+     "hit": 160,
      "label": "Pass Attempts",
-     "n": 338,
-     "pct": 0.4645
+     "n": 342,
+     "pct": 0.4678
     },
     "pass_cmp": {
-     "hit": 170,
+     "hit": 173,
      "label": "Completions",
-     "n": 364,
-     "pct": 0.467
+     "n": 368,
+     "pct": 0.4701
     },
     "pass_int": {
-     "hit": 175,
+     "hit": 177,
      "label": "Interceptions",
-     "n": 362,
-     "pct": 0.4834
+     "n": 366,
+     "pct": 0.4836
     },
     "pass_td": {
-     "hit": 207,
+     "hit": 209,
      "label": "Passing TDs",
-     "n": 364,
-     "pct": 0.5687
+     "n": 368,
+     "pct": 0.5679
     },
     "pass_yds": {
-     "hit": 177,
+     "hit": 178,
      "label": "Passing Yards",
-     "n": 364,
-     "pct": 0.4863
+     "n": 368,
+     "pct": 0.4837
     },
     "qb_rush": {
-     "hit": 163,
+     "hit": 164,
      "label": "Rushing Yards",
-     "n": 329,
-     "pct": 0.4954
+     "n": 333,
+     "pct": 0.4925
     },
     "rec": {
-     "hit": 1139,
+     "hit": 1154,
      "label": "Receptions",
-     "n": 2128,
-     "pct": 0.5352
+     "n": 2152,
+     "pct": 0.5362
     },
     "rec_yds": {
-     "hit": 864,
+     "hit": 875,
      "label": "Receiving Yards",
-     "n": 1629,
-     "pct": 0.5304
+     "n": 1649,
+     "pct": 0.5306
     },
     "rush_att": {
-     "hit": 258,
+     "hit": 261,
      "label": "Rush Attempts",
-     "n": 499,
-     "pct": 0.517
+     "n": 505,
+     "pct": 0.5168
     },
     "rush_yds": {
-     "hit": 334,
+     "hit": 339,
      "label": "Rushing Yards",
-     "n": 675,
-     "pct": 0.4948
+     "n": 683,
+     "pct": 0.4963
     },
     "scrim": {
-     "hit": 270,
+     "hit": 274,
      "label": "Rush + Rec Yards",
-     "n": 556,
-     "pct": 0.4856
+     "n": 563,
+     "pct": 0.4867
     }
    },
    "by_source": {
     "book": {
-     "hit": 4229,
-     "n": 8193,
-     "pct": 0.5162
+     "hit": 4282,
+     "n": 8291,
+     "pct": 0.5165
     }
    },
    "curve": [
@@ -2075,124 +2076,99 @@
      "n": 43
     },
     {
-     "correct": 215,
-     "cum_acc": 0.5162,
+     "correct": 268,
+     "cum_acc": 0.5165,
      "date": "2026-12-13",
-     "n": 395
+     "n": 493
     }
    ],
-   "hit": 4229,
-   "pct": 0.5162,
-   "total": 8193
+   "hit": 4282,
+   "pct": 0.5165,
+   "total": 8291
   },
   "tuning": {
    "_market": {
     "default": 3,
     "k": 80,
-    "logloss": 0.6857,
-    "logloss_default": 0.7052,
-    "n": 8193
+    "logloss": 0.6855,
+    "logloss_default": 0.7051,
+    "n": 8291
    },
    "anytd": {
-    "bias": 0.964,
-    "n": 585,
-    "raw_bias": 0.964,
-    "spread": 1.0036
+    "bias": 0.9552,
+    "n": 594,
+    "raw_bias": 0.9552,
+    "spread": 1.0052
    },
    "pass_att": {
-    "bias": 1.0288,
-    "n": 338,
-    "raw_bias": 1.0288,
+    "bias": 1.0285,
+    "n": 342,
+    "raw_bias": 1.0285,
     "spread": 1.5
    },
    "pass_cmp": {
-    "bias": 1.025,
-    "n": 364,
-    "raw_bias": 1.025,
+    "bias": 1.0251,
+    "n": 368,
+    "raw_bias": 1.0251,
     "spread": 1.5
    },
    "pass_int": {
     "bias": 1.5,
-    "n": 362,
-    "raw_bias": 1.6047,
-    "spread": 1.1443
+    "n": 366,
+    "raw_bias": 1.6165,
+    "spread": 1.1478
    },
    "pass_td": {
-    "bias": 1.0042,
-    "n": 364,
-    "raw_bias": 1.0042,
-    "spread": 0.9921
+    "bias": 1.0027,
+    "n": 368,
+    "raw_bias": 1.0027,
+    "spread": 0.9965
    },
    "pass_yds": {
-    "bias": 1.036,
-    "n": 364,
-    "raw_bias": 1.036,
+    "bias": 1.0368,
+    "n": 368,
+    "raw_bias": 1.0368,
     "spread": 1.5
    },
    "qb_rush": {
-    "bias": 1.0461,
-    "n": 329,
-    "raw_bias": 1.0461,
+    "bias": 1.0522,
+    "n": 333,
+    "raw_bias": 1.0522,
     "spread": 1.5
    },
    "rec": {
-    "bias": 1.0243,
-    "n": 2128,
-    "raw_bias": 1.0243,
-    "spread": 1.157
+    "bias": 1.0247,
+    "n": 2152,
+    "raw_bias": 1.0247,
+    "spread": 1.1556
    },
    "rec_yds": {
-    "bias": 1.0321,
-    "n": 1629,
-    "raw_bias": 1.0321,
+    "bias": 1.0342,
+    "n": 1649,
+    "raw_bias": 1.0342,
     "spread": 1.5
    },
    "rush_att": {
-    "bias": 1.0542,
-    "n": 499,
-    "raw_bias": 1.0542,
+    "bias": 1.0532,
+    "n": 505,
+    "raw_bias": 1.0532,
     "spread": 1.5
    },
    "rush_yds": {
-    "bias": 1.0381,
-    "n": 675,
-    "raw_bias": 1.0381,
+    "bias": 1.0388,
+    "n": 683,
+    "raw_bias": 1.0388,
     "spread": 1.5
    },
    "scrim": {
-    "bias": 1.0372,
-    "n": 556,
-    "raw_bias": 1.0372,
+    "bias": 1.0358,
+    "n": 563,
+    "raw_bias": 1.0358,
     "spread": 1.5
    }
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-12T00:28:23Z",
-   "metrics": {
-    "acc": 0.6675,
-    "brier": 0.214,
-    "elo_only": {
-     "acc": 0.6572,
-     "brier": 0.215,
-     "logloss": 0.616,
-     "n": 388
-    },
-    "glm_only": {
-     "acc": 0.6314,
-     "brier": 0.2311,
-     "logloss": 0.6554,
-     "n": 388
-    },
-    "logloss": 0.6143,
-    "n": 388
-   },
-   "model_version": 3,
-   "notes": "478 completed games; changed: form decay",
-   "reason": "kept incumbent (challenger 0.6143 vs 0.6106)"
-  },
   {
    "adopted": false,
    "at": "2026-12-12T01:29:15Z",
@@ -3667,7 +3643,32 @@
    "model_version": 3,
    "notes": "487 completed games",
    "reason": "kept incumbent (challenger 0.6119 vs 0.6106)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-14T00:28:53Z",
+   "metrics": {
+    "acc": 0.6642,
+    "brier": 0.2134,
+    "elo_only": {
+     "acc": 0.6566,
+     "brier": 0.2142,
+     "logloss": 0.6138,
+     "n": 399
+    },
+    "glm_only": {
+     "acc": 0.6291,
+     "brier": 0.2315,
+     "logloss": 0.6563,
+     "n": 399
+    },
+    "logloss": 0.6126,
+    "n": 399
+   },
+   "model_version": 3,
+   "notes": "489 completed games; changed: form decay",
+   "reason": "kept incumbent (challenger 0.6126 vs 0.6106)"
   }
  ],
- "updated": "2026-12-13T23:29:23Z"
+ "updated": "2026-12-14T00:29:00Z"
 }

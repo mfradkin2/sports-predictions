@@ -91,45 +91,45 @@
    "scale": 400.0
   },
   "ratings": {
-   "Anaheim Ducks": 1461.6,
-   "Boston Bruins": 1520.26,
-   "Buffalo Sabres": 1522.34,
-   "Calgary Flames": 1440.4,
-   "Carolina Hurricanes": 1672.0,
-   "Chicago Blackhawks": 1397.69,
-   "Colorado Avalanche": 1583.25,
-   "Columbus Blue Jackets": 1490.02,
-   "Dallas Stars": 1565.06,
+   "Anaheim Ducks": 1461.58,
+   "Boston Bruins": 1520.25,
+   "Buffalo Sabres": 1522.38,
+   "Calgary Flames": 1440.46,
+   "Carolina Hurricanes": 1671.97,
+   "Chicago Blackhawks": 1397.66,
+   "Colorado Avalanche": 1583.19,
+   "Columbus Blue Jackets": 1489.98,
+   "Dallas Stars": 1565.04,
    "Detroit Red Wings": 1436.92,
-   "Edmonton Oilers": 1565.11,
+   "Edmonton Oilers": 1565.15,
    "Florida Panthers": 1531.36,
-   "Los Angeles Kings": 1464.13,
-   "Minnesota Wild": 1567.38,
-   "Montreal Canadiens": 1521.22,
-   "Nashville Predators": 1519.38,
-   "New Jersey Devils": 1593.7,
-   "New York Islanders": 1467.65,
-   "New York Rangers": 1472.88,
+   "Los Angeles Kings": 1464.14,
+   "Minnesota Wild": 1567.4,
+   "Montreal Canadiens": 1519.78,
+   "Nashville Predators": 1519.4,
+   "New Jersey Devils": 1593.79,
+   "New York Islanders": 1467.66,
+   "New York Rangers": 1472.85,
    "Ottawa Senators": 1561.72,
-   "Philadelphia Flyers": 1478.94,
-   "Pittsburgh Penguins": 1462.22,
-   "San Jose Sharks": 1422.72,
-   "Seattle Kraken": 1432.18,
-   "St. Louis Blues": 1515.86,
-   "Tampa Bay Lightning": 1528.93,
-   "Toronto Maple Leafs": 1431.91,
-   "Utah Mammoth": 1495.81,
-   "Vancouver Canucks": 1323.3,
-   "Vegas Golden Knights": 1538.98,
-   "Washington Capitals": 1534.56,
-   "Winnipeg Jets": 1480.54
+   "Philadelphia Flyers": 1479.01,
+   "Pittsburgh Penguins": 1462.2,
+   "San Jose Sharks": 1422.7,
+   "Seattle Kraken": 1432.22,
+   "St. Louis Blues": 1515.87,
+   "Tampa Bay Lightning": 1528.95,
+   "Toronto Maple Leafs": 1431.88,
+   "Utah Mammoth": 1495.76,
+   "Vancouver Canucks": 1323.36,
+   "Vegas Golden Knights": 1538.89,
+   "Washington Capitals": 1535.99,
+   "Winnipeg Jets": 1480.5
   }
  },
  "last_metrics": {
-  "acc": 0.5564,
+  "acc": 0.5569,
   "brier": 0.2419,
   "elo_only": {
-   "acc": 0.5625,
+   "acc": 0.5619,
    "brier": 0.243,
    "logloss": 0.6788,
    "n": 1792
@@ -181,34 +181,6 @@
  "model_version": 3,
  "new_games_this_run": 0,
  "optimizer": [
-  {
-   "adopted": false,
-   "at": "2026-12-12T10:30:58Z",
-   "end": 0.6766,
-   "evals": 18,
-   "moves": [],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "margin_diff",
-     "venue_diff",
-     "rest_diff",
-     "b2b_diff",
-     "h2h_diff",
-     "off_diff",
-     "def_diff",
-     "exp_diff"
-    ],
-    "form": {
-     "decay": 0.9,
-     "n": 16
-    },
-    "logloss": 0.6779,
-    "won": false
-   },
-   "start": 0.6766
-  },
   {
    "adopted": false,
    "at": "2026-12-12T11:30:07Z",
@@ -1471,14 +1443,39 @@
     "won": false
    },
    "start": 0.6765
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-14T00:30:50Z",
+   "end": 0.6765,
+   "evals": 18,
+   "moves": [],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "form_diff",
+     "rest_diff",
+     "h2h_diff",
+     "off_diff",
+     "exp_diff"
+    ],
+    "form": {
+     "decay": 0.94,
+     "n": 25
+    },
+    "logloss": 0.6779,
+    "won": false
+   },
+   "start": 0.6765
   }
  ],
  "props": {
   "graded_this_run": 4,
   "lines": {
-   "games": 2,
+   "games": 5,
    "mode": "book",
-   "status": "budgeted"
+   "status": "live"
   },
   "record": {
    "by_conf": {
@@ -2034,31 +2031,6 @@
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-12T00:30:27Z",
-   "metrics": {
-    "acc": 0.5603,
-    "brier": 0.2421,
-    "elo_only": {
-     "acc": 0.5631,
-     "brier": 0.243,
-     "logloss": 0.6789,
-     "n": 1774
-    },
-    "glm_only": {
-     "acc": 0.5434,
-     "brier": 0.2487,
-     "logloss": 0.6911,
-     "n": 1774
-    },
-    "logloss": 0.6769,
-    "n": 1774
-   },
-   "model_version": 3,
-   "notes": "1864 completed games",
-   "reason": "kept incumbent (challenger 0.6769 vs 0.6768)"
-  },
   {
    "adopted": false,
    "at": "2026-12-12T01:31:48Z",
@@ -3533,7 +3505,32 @@
    "model_version": 3,
    "notes": "1882 completed games",
    "reason": "kept incumbent (challenger 0.6765 vs 0.6762)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-14T00:30:49Z",
+   "metrics": {
+    "acc": 0.5569,
+    "brier": 0.2419,
+    "elo_only": {
+     "acc": 0.5619,
+     "brier": 0.243,
+     "logloss": 0.6788,
+     "n": 1792
+    },
+    "glm_only": {
+     "acc": 0.5379,
+     "brier": 0.2469,
+     "logloss": 0.6872,
+     "n": 1792
+    },
+    "logloss": 0.6765,
+    "n": 1792
+   },
+   "model_version": 3,
+   "notes": "1882 completed games",
+   "reason": "kept incumbent (challenger 0.6765 vs 0.6762)"
   }
  ],
- "updated": "2026-12-13T23:31:26Z"
+ "updated": "2026-12-14T00:30:56Z"
 }
