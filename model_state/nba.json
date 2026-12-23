@@ -1,5 +1,5 @@
 {
- "archive_size": 1757,
+ "archive_size": 1758,
  "best": {
   "adopted_at": "2026-12-17T04:29:25Z",
   "metrics": {
@@ -78,9 +78,9 @@
    "Portland Trail Blazers": 51,
    "Sacramento Kings": 48,
    "San Antonio Spurs": 58,
-   "Toronto Raptors": 50,
+   "Toronto Raptors": 51,
    "Utah Jazz": 50,
-   "Washington Wizards": 49
+   "Washington Wizards": 50
   },
   "params": {
    "hfa": 37.199999999999996,
@@ -117,92 +117,67 @@
    "Portland Trail Blazers": 1531.63,
    "Sacramento Kings": 1278.26,
    "San Antonio Spurs": 1691.69,
-   "Toronto Raptors": 1472.64,
+   "Toronto Raptors": 1454.47,
    "Utah Jazz": 1338.74,
-   "Washington Wizards": 1349.21
+   "Washington Wizards": 1367.37
   }
  },
  "last_metrics": {
-  "acc": 0.6773,
-  "brier": 0.2085,
+  "acc": 0.6775,
+  "brier": 0.2087,
   "elo_only": {
-   "acc": 0.6689,
-   "brier": 0.2098,
-   "logloss": 0.607,
-   "n": 1667
+   "acc": 0.6685,
+   "brier": 0.2099,
+   "logloss": 0.6072,
+   "n": 1668
   },
   "glm_only": {
-   "acc": 0.6719,
-   "brier": 0.2143,
-   "logloss": 0.6201,
-   "n": 1667
+   "acc": 0.6715,
+   "brier": 0.2146,
+   "logloss": 0.6208,
+   "n": 1668
   },
-  "logloss": 0.6044,
-  "n": 1667
+  "logloss": 0.6048,
+  "n": 1668
  },
  "league": "nba",
  "ledger": {
   "components": {
    "elo": {
-    "acc": 0.6483,
-    "brier": 0.2237,
-    "logloss": 0.6387,
-    "n": 435
+    "acc": 0.6468,
+    "brier": 0.224,
+    "logloss": 0.6393,
+    "n": 436
    },
    "final": {
-    "acc": 0.6667,
-    "brier": 0.2194,
-    "logloss": 0.6304,
-    "n": 435
+    "acc": 0.6651,
+    "brier": 0.2196,
+    "logloss": 0.6308,
+    "n": 436
    },
    "glm": {
-    "acc": 0.6322,
-    "brier": 0.2275,
-    "logloss": 0.6498,
-    "n": 435
+    "acc": 0.6307,
+    "brier": 0.2277,
+    "logloss": 0.6502,
+    "n": 436
    },
    "prior": {
-    "acc": 0.6253,
-    "brier": 0.2273,
-    "logloss": 0.6518,
-    "n": 435
+    "acc": 0.6239,
+    "brier": 0.2275,
+    "logloss": 0.6521,
+    "n": 436
    }
   },
-  "graded": 435,
+  "graded": 436,
   "trust": {
-   "logloss": 0.638,
-   "n": 435,
+   "logloss": 0.6384,
+   "n": 436,
    "trust": 0.5
   }
  },
  "model_version": 3,
- "new_games_this_run": 0,
+ "new_games_this_run": 1,
  "optimizer": [
-  {
-   "adopted": false,
-   "at": "2026-12-19T14:42:16Z",
-   "end": 0.6051,
-   "evals": 18,
-   "moves": [],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "form_diff",
-     "venue_diff",
-     "h2h_diff",
-     "off_diff",
-     "sos_diff"
-    ],
-    "form": {
-     "decay": 0.97,
-     "n": 25
-    },
-    "logloss": 0.607,
-    "won": false
-   },
-   "start": 0.6051
-  },
   {
    "adopted": false,
    "at": "2026-12-19T15:29:37Z",
@@ -1473,6 +1448,36 @@
     "won": false
    },
    "start": 0.6044
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-23T02:44:37Z",
+   "end": 0.6048,
+   "evals": 18,
+   "moves": [],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "form_diff",
+     "margin_diff",
+     "rest_diff",
+     "b2b_diff",
+     "h2h_diff",
+     "wpct_diff",
+     "off_diff",
+     "def_diff",
+     "sos_diff",
+     "exp_diff"
+    ],
+    "form": {
+     "decay": 1.0,
+     "n": 12
+    },
+    "logloss": 0.6068,
+    "won": false
+   },
+   "start": 0.6048
   }
  ],
  "props": {
@@ -1964,31 +1969,6 @@
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-19T08:18:56Z",
-   "metrics": {
-    "acc": 0.6762,
-    "brier": 0.2088,
-    "elo_only": {
-     "acc": 0.6683,
-     "brier": 0.2101,
-     "logloss": 0.6078,
-     "n": 1643
-    },
-    "glm_only": {
-     "acc": 0.6689,
-     "brier": 0.2146,
-     "logloss": 0.6205,
-     "n": 1643
-    },
-    "logloss": 0.6051,
-    "n": 1643
-   },
-   "model_version": 3,
-   "notes": "1733 completed games",
-   "reason": "kept incumbent (challenger 0.6051 vs 0.6039)"
-  },
   {
    "adopted": false,
    "at": "2026-12-19T08:30:14Z",
@@ -3463,7 +3443,32 @@
    "model_version": 3,
    "notes": "1757 completed games",
    "reason": "kept incumbent (challenger 0.6044 vs 0.6039)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-23T02:44:36Z",
+   "metrics": {
+    "acc": 0.6775,
+    "brier": 0.2087,
+    "elo_only": {
+     "acc": 0.6685,
+     "brier": 0.2099,
+     "logloss": 0.6072,
+     "n": 1668
+    },
+    "glm_only": {
+     "acc": 0.6715,
+     "brier": 0.2146,
+     "logloss": 0.6208,
+     "n": 1668
+    },
+    "logloss": 0.6048,
+    "n": 1668
+   },
+   "model_version": 3,
+   "notes": "1758 completed games",
+   "reason": "kept incumbent (challenger 0.6048 vs 0.6039)"
   }
  ],
- "updated": "2026-12-23T02:35:59Z"
+ "updated": "2026-12-23T02:44:41Z"
 }
