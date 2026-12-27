@@ -179,34 +179,8 @@
   }
  },
  "model_version": 3,
- "new_games_this_run": 1,
+ "new_games_this_run": 0,
  "optimizer": [
-  {
-   "adopted": false,
-   "at": "2026-12-26T01:31:04Z",
-   "end": 0.6776,
-   "evals": 18,
-   "moves": [],
-   "probe": {
-    "features": [
-     "elo_diff",
-     "pyth_diff",
-     "form_diff",
-     "venue_diff",
-     "b2b_diff",
-     "wpct_diff",
-     "sos_diff",
-     "exp_diff"
-    ],
-    "form": {
-     "decay": 0.85,
-     "n": 12
-    },
-    "logloss": 0.6794,
-    "won": false
-   },
-   "start": 0.6776
-  },
   {
    "adopted": false,
    "at": "2026-12-26T01:35:52Z",
@@ -1447,6 +1421,31 @@
     "won": false
    },
    "start": 0.6772
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-27T05:30:39Z",
+   "end": 0.6772,
+   "evals": 18,
+   "moves": [],
+   "probe": {
+    "features": [
+     "elo_diff",
+     "pyth_diff",
+     "form_diff",
+     "margin_diff",
+     "b2b_diff",
+     "off_diff",
+     "sos_diff"
+    ],
+    "form": {
+     "decay": 0.8,
+     "n": 16
+    },
+    "logloss": 0.6793,
+    "won": false
+   },
+   "start": 0.6772
   }
  ],
  "props": {
@@ -2058,31 +2057,6 @@
   }
  },
  "runs": [
-  {
-   "adopted": false,
-   "at": "2026-12-25T19:30:10Z",
-   "metrics": {
-    "acc": 0.5609,
-    "brier": 0.2424,
-    "elo_only": {
-     "acc": 0.5609,
-     "brier": 0.2436,
-     "logloss": 0.6801,
-     "n": 1865
-    },
-    "glm_only": {
-     "acc": 0.5405,
-     "brier": 0.2467,
-     "logloss": 0.6868,
-     "n": 1865
-    },
-    "logloss": 0.6776,
-    "n": 1865
-   },
-   "model_version": 3,
-   "notes": "1955 completed games",
-   "reason": "kept incumbent (challenger 0.6776 vs 0.6762)"
-  },
   {
    "adopted": false,
    "at": "2026-12-25T19:47:02Z",
@@ -3557,7 +3531,32 @@
    "model_version": 3,
    "notes": "1963 completed games",
    "reason": "kept incumbent (challenger 0.6772 vs 0.6762)"
+  },
+  {
+   "adopted": false,
+   "at": "2026-12-27T05:30:38Z",
+   "metrics": {
+    "acc": 0.5627,
+    "brier": 0.2422,
+    "elo_only": {
+     "acc": 0.5617,
+     "brier": 0.2434,
+     "logloss": 0.6797,
+     "n": 1873
+    },
+    "glm_only": {
+     "acc": 0.543,
+     "brier": 0.2466,
+     "logloss": 0.6866,
+     "n": 1873
+    },
+    "logloss": 0.6772,
+    "n": 1873
+   },
+   "model_version": 3,
+   "notes": "1963 completed games",
+   "reason": "kept incumbent (challenger 0.6772 vs 0.6762)"
   }
  ],
- "updated": "2026-12-27T04:30:42Z"
+ "updated": "2026-12-27T05:30:44Z"
 }
